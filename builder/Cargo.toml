@@ -1,0 +1,16 @@
+[package]
+name = "chars-makemeahanzi-builder"
+description = "Builds the chars-makemeahanzi dataset from graphics.txt of Make Me a Hanzi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+chars-makemeahanzi.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

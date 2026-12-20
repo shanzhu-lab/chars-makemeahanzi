@@ -1,0 +1,16 @@
+[package]
+name = "chars-makemeahanzi"
+description = "The types of the chars-makemeahanzi dataset: the outline and the median of every stroke of every glyph of Make Me a Hanzi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true
